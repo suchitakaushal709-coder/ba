@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>The Digi Quiz</title>
+    <link rel="icon" type="image/png" href="/desktop/SC/monogram.png">
+    <style>
+        .uk {
+            background-color: bisque;
+            color: rgb(106, 74, 136);
+            font-style: italic;
+            text-align: center;
+            box-sizing: border-box;
+            font-size: 50px;
+            font-family: Lucida Handwriting;
+            margin: 0%;
+            padding: 5px;
+        }
+        form {
+            background-color: bisque;
+            color: brown;
+            font-size: 1.2rem;
+            border-radius: 10px;
+            padding: 1.5rem;
+            max-width: 600px;
+            margin: 0 auto;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        form label {
+            display: block;
+            margin-top: 0.8rem;
+            font-weight: bold;
+        }
+
+        form input {
+            width: 100%;
+            padding: 0.5rem;
+            font-size: 1rem;
+            border: 1px solid #999;
+            border-radius: 4px;
+            margin-top: 0.3rem;
+        }
+
+        .row {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .row>div {
+            flex: 1;
+            min-width: 150px;
+        }
+
+        input[type="submit"],
+        .btn-home {
+            background-color: brown;
+            color: white;
+            border: none;
+            padding: 0.7rem 2rem;
+            border-radius: 5px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            margin-top: 1rem;
+            display: block;
+            width: 100%;
+        }
+
+        input[type="submit"]:hover,
+        .btn-home:hover {
+            background-color: #6b1d1d;
+        }
+
+    </style>
+    </head>
+        <body style="background-color: rgb(22, 22, 118);">
+    <p class="uk">The Wonderful Quiz</p><hr>
+    <form action="Quiz Result.HTML" method="get">
+
+        <label for="lname">What is the capital of India?</label>
+        <input type="text" id="lname" name="lname" required>
+
+        <div class="row">
+            <div>
+                <label for="Class">How many states are there in India?</label>
+                <input type="number" id="Class" name="cl" required>
+            </div>
+
+
+        </div>
+
+        <label for="cn">Which country lies to the west of India?</label>
+        <input type="text" id="cn" name="contact_no" required>
+        <div>
+                <label for="sec">What is National Animal of India?</label>
+                <input type="text" id="sec" name="section" required>
+            </div>
+
+        <input type="submit" value="Submit">
+    </form>
+    <hr>
+
+    
+
+</body>
+
+
+    </body>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>The Digi Quiz</title>
+    <link rel="icon" type="image/png" href="/desktop/SC/monogram.png">
+
+    <style>
+        .city {
+            background-color: yellow;
+            box-sizing: border-box;
+            color: black;
+            font-size: larger;
+            border: 5px;
+            margin: 0%;
+            padding: 2px;
+        }
+
+        
+
+        
+
+        .uk {
+            background-color: bisque;
+            color: rgb(106, 74, 136);
+            font-style: italic;
+            text-align: center;
+            box-sizing: border-box;
+            font-size: 50px;
+            font-family: Lucida Handwriting;
+            margin: 0%;
+            padding: 5px;
+        }
+
+        button {
+            background-color: rgb(86, 108, 127);
+            background-size: cover;
+            text-align: center;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-size: 25px;
+            font-style: italic;
+            margin: 5px;
+            margin-right: 200px;
+            padding: 5px;
+            box-shadow: inset;
+            color: rgb(213, 185, 185);
+        }
+
+        form {
+            background-color: bisque;
+            color: brown;
+            font-size: 1.2rem;
+            border-radius: 10px;
+            padding: 1.5rem;
+            max-width: 600px;
+            margin: 0 auto;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        form label {
+            display: block;
+            margin-top: 0.8rem;
+            font-weight: bold;
+        }
+
+        form input {
+            width: 100%;
+            padding: 0.5rem;
+            font-size: 1rem;
+            border: 1px solid #999;
+            border-radius: 4px;
+            margin-top: 0.3rem;
+        }
+
+        .row {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .row>div {
+            flex: 1;
+            min-width: 150px;
+        }
+
+        input[type="submit"],
+        .btn-home {
+            background-color: brown;
+            color: white;
+            border: none;
+            padding: 0.7rem 2rem;
+            border-radius: 5px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            margin-top: 1rem;
+            display: block;
+            width: 100%;
+        }
+
+        input[type="submit"]:hover,
+        .btn-home:hover {
+            background-color: #6b1d1d;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            text-decoration: underline;
+            font-size: clamp(1.8rem, 5vw, 2.5rem);
+        }
+        .ak {
+            font-size: 50px;
+            margin: 0%;
+            max-width: auto;
+            padding: 5px;
+            text-align: center;
+            background-color: bisque;
+            border-radius: 5px;
+            color: peru;
+            font-style: italic;
+            font-family: Lucida Handwriting;
+        }
+
+    </style>
+</head>
+
+<body style="background-color: rgb(13, 13, 95);">
+    <p class="city"><b>Note:</b> View in landscape mode for a better experience.</p>
+    
+    <hr>
+    <p class="uk">The Digi Quiz<br><small>A platform with infinite online quizes</small> </p>
+    <hr>
+    
+    <h1>Register Before You Continue</h1>
+    <form action="Form Result.HTML" method="get">
+
+        <label for="lname">Name of Participant:</label>
+        <input type="text" id="lname" name="lname" required>
+
+        <div class="row">
+            <div>
+                <label for="Class">Class:</label>
+                <input type="number" id="Class" name="cl" required>
+            </div>
+
+
+        </div>
+
+        <label for="cn">Contact Number:</label>
+        <input type="text" id="cn" name="contact_no" required>
+
+        <input type="submit" value="Submit">
+    </form>
+    <hr>
+    <p class="ak">
+        For further details email us at <a href="mailto:suchitakaushal709@gmail.com" title="Click to email">suchitakaushal709@gmail.com</a>
+    </p>
+    <hr>
+
+</body>
+
+</html>
